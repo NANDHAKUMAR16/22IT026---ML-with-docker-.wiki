@@ -61,6 +61,19 @@
     **syntax to change the PORT : ** -p host_port:container_port => -p 26:80
 
 
+**Docker login:**
+![image](https://github.com/user-attachments/assets/59516ef9-fbd9-4a9c-b775-4021266b1164)
+
+Docker logout:
+![image](https://github.com/user-attachments/assets/bb1586a0-e52a-4288-81ad-9c7621ed515b)
+
+**Create the python file that consists route:**
+![image](https://github.com/user-attachments/assets/1101aa25-f75d-431f-b6ff-5dfba50a782b)
+
+
+**Running on PORT 5000:**
+![image](https://github.com/user-attachments/assets/2d5d612f-169c-4f5d-a8a3-27583a1493a5)
+
 
 
 
