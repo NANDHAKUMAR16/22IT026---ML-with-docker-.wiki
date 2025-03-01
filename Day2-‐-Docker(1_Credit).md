@@ -12,7 +12,7 @@
     1) Consistency
     2) Version control
     3) Resource efficiency
-    4) Reproducability
+    4) Reproduceability
     5) Isolation
     6) Scalability
 
@@ -23,7 +23,8 @@
 **Login into docker-hub:**
 ![image](https://github.com/user-attachments/assets/1b4d772a-bbec-44da-811e-f3248a344725)
 
+**Docker images:**
+![image](https://github.com/user-attachments/assets/5c4056d8-3339-4175-afe5-b3384c2e558a)
 
-
-
+**Docker pull nginx:**
 
